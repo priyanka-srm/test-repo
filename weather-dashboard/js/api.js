@@ -5,7 +5,7 @@
 
 import { state } from "./state.js";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://weather-dashboard-api-c9p9.onrender.com";
 
 /* ==========================================
    FETCH WEATHER
