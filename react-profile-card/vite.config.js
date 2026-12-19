@@ -1,7 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: '/test-repo/react-profile-card-site/',
+  build: {
+    outDir: '../react-profile-card-site',
+    emptyOutDir: true,
+  },
 })
