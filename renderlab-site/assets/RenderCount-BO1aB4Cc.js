@@ -1,0 +1,1 @@
+import{n as e}from"./index-Cz7JbG2w.js";var t=e();function n({label:e=`Render count`,value:n=1}){return(0,t.jsxs)(`div`,{className:`render-counter`,"aria-label":`${e}: ${n}`,children:[(0,t.jsx)(`span`,{children:e}),(0,t.jsx)(`strong`,{children:n})]})}export{n as t};
