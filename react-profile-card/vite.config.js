@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/test-repo/react-profile-card-site/',
+  base: '/frontend-projects/react-profile-card-site/',
   build: {
     outDir: '../react-profile-card-site',
     emptyOutDir: true,
