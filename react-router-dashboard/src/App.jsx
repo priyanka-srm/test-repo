@@ -1,7 +1,9 @@
+
 import {
-  createBrowserRouter,
+  createHashRouter,
   RouterProvider,
 } from "react-router-dom";
+
 import DashboardLayout from "./components/DashboardLayout";
 import RequireAuth from "./components/RequireAuth";
 import Home from "./pages/Home";
@@ -13,12 +15,14 @@ import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
 import UserDetails from "./pages/UserDetails";
 import NotFound from "./pages/NotFound";
-const router = createBrowserRouter([
+
+const router = createHashRouter([
   // Login is outside DashboardLayout
   {
     path: "/login",
     element: <Login />,
   },
+
   // Dashboard Layout
   {
     element: <DashboardLayout />,
@@ -43,6 +47,7 @@ const router = createBrowserRouter([
         path: "/users/:id",
         element: <UserDetails />,
       },
+
       // Protected routes
       {
         element: <RequireAuth />,
@@ -59,13 +64,17 @@ const router = createBrowserRouter([
       },
     ],
   },
+
   // 404
   {
     path: "*",
     element: <NotFound />,
   },
 ]);
+
 function App() {
   return <RouterProvider router={router} />;
 }
+
 export default App;
+
